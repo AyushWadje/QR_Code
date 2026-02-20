@@ -1,9 +1,12 @@
 import qrcode
-Linkin_link ="https://www.linkedin.com/in/ayush-wadje-a897a9234/"
+QR_VERSION = 1
+QR_BOX_SIZE = 5
+QR_BORDER = 5
 
+LINKEDIN_LINK = "https://www.linkedin.com/in/ayush-wadje-a897a9234/"
 
-qr = qrcode.QRCode(version = 1, box_size = 5, border = 5)
-qr.add_data(Linkin_link)
+qr = qrcode.QRCode(version=QR_VERSION, box_size=QR_BOX_SIZE, border=QR_BORDER)
+qr.add_data(LINKEDIN_LINK)
 qr.make()
 
 img = qr.make_image(fill_color = 'black', back_color = 'white')
